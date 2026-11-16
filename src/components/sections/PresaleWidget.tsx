@@ -100,7 +100,7 @@ const CRYPTO_CHECKOUT_METHOD = {
   chain: "Any network",
   available: true,
   offchain: true,
-  note: "Many more coins",
+  note: "Many more coins / NOWPayments",
 } as PaymentMethod;
 
 /* ------------------------------------------------------------------ */
@@ -800,7 +800,7 @@ export function PresaleWidget() {
 
                 {isOffchain && (
                   <p className="text-white/50 text-xs leading-relaxed">
-                    {`You'll be taken to a secure checkout where you choose BTC, ETH, USDT, USDC or another coin. Your ${PRESALE_TOKEN.symbol} is credited to your connected wallet once the payment is confirmed. Minimum purchase ${formatUsd(MIN_CHECKOUT_USD)}.`}
+                    {`You'll be taken to a secure checkout where you choose BTC, ETH, USDT, USDC or another coin. Network fees are paid by the buyer, so send the full amount shown. Your ${PRESALE_TOKEN.symbol} is credited to your connected wallet once the payment is confirmed. Minimum purchase ${formatUsd(MIN_CHECKOUT_USD)}.`}
                   </p>
                 )}
 
