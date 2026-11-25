@@ -37,7 +37,7 @@ export const roadmapPhases: RoadmapPhase[] = [
   {
     phase: 2,
     title: "Presale Round 1",
-    quarter: "September 21, 2026",
+    quarter: "December 7, 2026",
     status: "upcoming",
     icon: "🚀",
     summary:
@@ -50,12 +50,12 @@ export const roadmapPhases: RoadmapPhase[] = [
       "Grow social media presence",
       "Gather early supporters and contributors",
     ],
-    highlight: "📅 September 21, 2026: Presale Round 1 Opens",
+    highlight: "📅 December 7, 2026: Presale Round 1 Opens",
   },
   {
     phase: 3,
     title: "Presale Round 2",
-    quarter: "December 21, 2026",
+    quarter: "March 7, 2026",
     status: "upcoming",
     icon: "🌐",
     summary:
@@ -124,7 +124,7 @@ export const roadmapPhases: RoadmapPhase[] = [
 
 /** Milestone events for the milestone banner */
 export const milestoneEvents = [
-  { date: "September 21, 2026", label: "Presale Round 1 Opens" },
-  { date: "December 21, 2026", label: "Presale Round 2 Opens" },
+  { date: "December 7, 2026", label: "Presale Round 1 Opens" },
+  { date: "March 7, 2026", label: "Presale Round 2 Opens" },
   { date: "July 9, 2028", label: "Presale MMC Unlocks" },
 ];
