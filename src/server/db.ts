@@ -50,6 +50,26 @@ export const db = {
       return data ? toOrder(data) : null;
     },
 
+
+async list(limit = 50, offset = 0) {
+  const safeLimit = Math.min(Math.max(limit, 1), 100);
+  const safeOffset = Math.max(offset, 0);
+
+  const { data, error, count } = await supabase
+    .from(TABLE)
+    .select("*", { count: "exact" })
+    .order("created_at", { ascending: false })
+    .range(safeOffset, safeOffset + safeLimit - 1);
+
+  if (error) throw error;
+
+  return {
+    orders: (data ?? []).map(toOrder),
+    total: count ?? 0,
+  };
+},
+
+
     async update(id: string, patch: Partial<Order>) {
       const row: Record<string, unknown> = {};
       if (patch.status !== undefined) row.status = patch.status;

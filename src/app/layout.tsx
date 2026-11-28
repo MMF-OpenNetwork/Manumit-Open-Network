@@ -1,9 +1,7 @@
+
 import type { Metadata } from "next";
 import "./globals.css";
-import { Navbar } from "@/components/layout/Navbar";
-import { Footer } from "@/components/layout/Footer";
-import { WaitlistModal } from "@/components/ui/WaitlistModal";
-import { MembershipModal } from "@/components/ui/MembershipModal";
+import { SiteChrome } from "@/components/layout/SiteChrome";
 import { Web3Provider } from "@/components/providers/Web3Provider";
 import { siteConfig } from "@/data/site-config";
 
@@ -50,14 +48,18 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: `${siteConfig.name} | MMC Token`,
-    description: "Compassion Multiplied. Join the MANUMIT CORE presale waitlist.",
+    description:
+      "Compassion Multiplied. Join the MANUMIT CORE presale waitlist.",
     images: [`${siteConfig.url}/og-image.png`],
     creator: "@manumitme",
   },
   robots: {
     index: true,
     follow: true,
-    googleBot: { index: true, follow: true },
+    googleBot: {
+      index: true,
+      follow: true,
+    },
   },
   metadataBase: new URL(siteConfig.url),
 };
@@ -71,23 +73,20 @@ export default function RootLayout({
     <html lang="en" className="scroll-smooth">
       <head>
         <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
+        <link
+          rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossOrigin="anonymous"
+        />
         <link
           href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,600&family=Inter:wght@300;400;500;600;700&display=swap"
           rel="stylesheet"
         />
       </head>
-      <body className="antialiased bg-coin-black text-white min-h-screen flex flex-col">
+
+      <body className="antialiased bg-coin-black text-white min-h-screen">
         <Web3Provider>
-          <Navbar />
-          <main className="flex-grow" id="main-content">
-            {children}
-          </main>
-          <Footer />
-          {/* Global waitlist modal — mounts once, listens for custom events */}
-          <WaitlistModal />
-          {/* Global membership modal — mounts once, listens for custom events */}
-          <MembershipModal />
+          <SiteChrome>{children}</SiteChrome>
         </Web3Provider>
       </body>
     </html>
