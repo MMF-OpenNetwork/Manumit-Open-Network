@@ -3,8 +3,8 @@
  *
  *   Sepolia  MMC token : 0x892d8FcAA3539191662918eB22E9f99Ca8478B16
  *            Presale   : 0x5AB51E9f88cEB680a64D9F887F6614A9d5e1fbb7
- *   Mainnet  MMC token : 00xBbCfE6803D40F410216E2aBEB6584Dbcf84d11aF
- *            Presale   : 0x9b6f86e21410e40f4E38D195AD35A157098660b8
+ *   Mainnet  MMC token : 0xe0DdbbbF0a06582b413B4111e0C760A2c57C4Cd0
+ *            Presale   : 0xc35A5169609d6Ef942C92D3e507350552660E50D
  *
  * Both contracts are verified on Etherscan; the shape of the ABI in
  * src/lib/presaleABI.json is the source of truth for every read and write the
@@ -79,8 +79,8 @@ interface NetworkConfig {
 }
 
 const MAINNET: NetworkConfig = {
-  token: "0xBbCfE6803D40F410216E2aBEB6584Dbcf84d11aF",
-  presale: "0x9b6f86e21410e40f4E38D195AD35A157098660b8",
+  token: "0xe0DdbbbF0a06582b413B4111e0C760A2c57C4Cd0",
+  presale: "0xc35A5169609d6Ef942C92D3e507350552660E50D",
   explorer: "https://etherscan.io",
   unlockDate: "2028-07-09T00:00:00Z",
   rounds: [
