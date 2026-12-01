@@ -1,10 +1,32 @@
 /**
  * Presale configuration.
  *
- *   Sepolia  MMC token : 0x892d8FcAA3539191662918eB22E9f99Ca8478B16
- *            Presale   : 0x5AB51E9f88cEB680a64D9F887F6614A9d5e1fbb7
+ *   Sepolia  MMC token : 0xD810d45DF5F1B79092daB6c7d80D5854ba5EB9E6
+ *            Presale   : 0x06b86936da2cf899ada35aa022321f185d3bd6b0
  *   Mainnet  MMC token : 0xe0DdbbbF0a06582b413B4111e0C760A2c57C4Cd0
  *            Presale   : 0xc35A5169609d6Ef942C92D3e507350552660E50D
+ * 
+ *  USDT
+  *   token: 0xdAC17F958D2ee523a2206206994597C13D831ec7
+  *   accepted: true
+  *   usdFeed: 0x3E7d1eAB13ad0104d2750B8863b489D65364e32D (Chainlink USDT/USD)
+  *   link: https://etherscan.io/address/0xdac17f958d2ee523a2206206994597c13d831ec7
+  *   link: https://data.chain.link/feeds/ethereum/mainnet/usdt-usd
+  *
+  *   USDC
+  *   token: 0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48
+  *   accepted: true
+  *   usdFeed: 0x8fFfFfd4AfB6115b954Bd326cbe7B4BA576818f6 (Chainlink USDC/USD)
+  *   link: https://etherscan.io/address/0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48
+  *   link: https://data.chain.link/feeds/ethereum/mainnet/usdc-usd
+  *
+  *   DAI
+  *   ]token: 0x6B175474E89094C44Da98b954EedeAC495271d0F
+  *   accepted: true
+  *   usdFeed: 0xAed0c38402a5d19df6E4c03F4E2DceD6e29c1ee9 (Chainlink DAI/USD)
+  *   link: https://etherscan.io/address/0x6b175474e89094c44da98b954eedeac495271d0f
+  *   link: https://data.chain.link/feeds/ethereum/mainnet/usdt-usd
+ * 
  *
  * Both contracts are verified on Etherscan; the shape of the ABI in
  * src/lib/presaleABI.json is the source of truth for every read and write the
