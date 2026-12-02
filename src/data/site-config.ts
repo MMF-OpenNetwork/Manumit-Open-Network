@@ -27,6 +27,7 @@ export const siteConfig = {
 
   // Whitepaper
   whitepaperUrl: "/Manumit_Open_Network_Whitepaper.pdf",
+  constitutionUrl: "/Manumit_Open_Network_Constitution.pdf",
 
   preIcoDate: "2026-09-21T00:00:00Z",
   icoDate: "2026-12-21T00:00:00Z",

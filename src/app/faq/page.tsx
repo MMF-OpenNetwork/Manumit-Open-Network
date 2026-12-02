@@ -70,6 +70,32 @@ export default async function FaqPage() {
             );
           })}
 
+
+          {/* Explore More FAQs */}
+          <SectionReveal delay={0.15}>
+            <div className="mb-10 rounded-2xl border border-forest/15 bg-forest/5 p-8 text-center">
+              <h3 className="font-display text-xl font-bold text-forest-dark mb-3">
+                Want to Explore More?
+              </h3>
+
+              <p className="text-ink/60 text-sm mb-6 max-w-xl mx-auto">
+                Have more questions about MANUMIT CORE? Explore our additional
+                documentation to learn more about our ecosystem, tokenomics,
+                governance, and the Manumit Open Network.
+              </p>
+
+              <a
+                href="/faq.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-forest-gradient text-white font-semibold text-sm shadow-forest hover:brightness-110 transition-all"
+              >
+                Read More FAQs →
+              </a>
+            </div>
+          </SectionReveal>
+
+
           {/* Still have questions */}
           <SectionReveal delay={0.2}>
             <div className="mt-8 rounded-2xl border border-gold/15 bg-gold/5 p-8 text-center">
