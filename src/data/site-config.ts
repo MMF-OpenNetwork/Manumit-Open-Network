@@ -26,9 +26,8 @@ export const siteConfig = {
   videoEmbedUrl: "/videoHomepage.mp4", // e.g. "https://www.youtube.com/embed/XXXXXXXXXXXX"
 
   // Whitepaper
-  whitepaperUrl: "/Manumit-Core-Whitepaper-v7.0.pdf",
+  whitepaperUrl: "/Manumit_Open_Network_Whitepaper.pdf",
 
-  // Presale round windows (ISO 8601), matching ROUND1/ROUND2 on the presale contract
   preIcoDate: "2026-09-21T00:00:00Z",
   icoDate: "2026-12-21T00:00:00Z",
 

@@ -13,36 +13,36 @@ export const metadata: Metadata = {
 const coreValues = [
   {
     letter: "M",
-    title: "Membership",
-    body: "We believe in supporting efforts that promote freedom, dignity, empowerment, and the removal of unjust barriers.",
+    title: "Manumission",
+    body: "We believe in freedom, dignity, empowerment, and the removals of unjust barriers.",
     color: "from-gold/20 to-gold/5 border-gold/20",
     textColor: "text-gold",
   },
   {
     letter: "A",
-    title: "Activity",
-    body: "We believe in accepting responsibility for one's actions, decisions, and commitments.",
+    title: "Accountability",
+    body: "We believe in personal responsibility and seeking lawful accountability for acts of injustice, oppression, corruption, and abuse.",
     color: "from-forest/20 to-forest/5 border-forest/20",
     textColor: "text-forest-dark",
   },
   {
     letter: "C",
-    title: "Calculation",
-    body: "We believe that people must earn trust through honesty, consistency, and ethical conduct.",
+    title: "Credibility",
+    body: "We believe that trust is earned through honesty, transparency, ethical conduct, and the creation and sharing of reliable, verifiable information.",
     color: "from-gold/20 to-gold/5 border-gold/20",
     textColor: "text-gold",
   },
   {
     letter: "T",
-    title: "Tracking",
-    body: "We reject deliberate deception, and endeavor to engage in good-faith dialogue, and are forever in the pursuit of truth.",
+    title: "Truth",
+    body: "We believe in the pursuit of truth, remaining informed, rejecting deliberate deception, and helping to bring awareness to activities consistent with the mission of Manumit.",
     color: "from-forest/20 to-forest/5 border-forest/20",
     textColor: "text-forest-dark",
   },
   {
     letter: "S",
-    title: "System",
-    body: "We acknowledge that meaningful change often requires personal effort, time, resources, and service.",
+    title: "Sacrifice",
+    body: "We believe that making our world better for all often requires personal effort, service, time, resources, and dedication.",
     color: "from-gold/20 to-gold/5 border-gold/20",
     textColor: "text-gold",
   },
@@ -65,6 +65,7 @@ const humanQualities = [
   { icon: "🗳️", label: "Advocacy" },
   { icon: "🏘️", label: "Community Engagement" },
   { icon: "🤝", label: "Human Connection" },
+  { icon: "🫶", label: "Kindness" },
 ];
 
 const whyMatters = [
@@ -73,12 +74,12 @@ const whyMatters = [
     body: "Many people want to support causes they care about but lack the financial flexibility to dedicate significant time and resources. By creating a community and system that rewards meaningful participation, members can become active contributors rather than passive observers.",
   },
   {
-    title: "Reducing Dependency on Gatekeepers",
+    title: "Supporting Traditional Advocacy and Reducing Dependency on Gatekeepers",
     body: "Traditional advocacy often depends on centralized organizations and institutions. A decentralized ecosystem allows network members to participate directly and retain greater ownership over their efforts and impact.",
   },
   {
     title: "Creating Value Around Human Qualities",
-    body: "As artificial intelligence and automation continue to reshape industries, uniquely human qualities become increasingly important. Empathy, compassion, mentorship, advocacy, and community-building are qualities that cannot be fully replicated by machines. Manumit Core seeks to recognize and reward these contributions.",
+    body: "As artificial intelligence and automation continue to reshape industries, uniquely human qualities become increasingly important.  Empathy, compassion, mentorship, advocacy, and community-building are qualities that cannot be fully replicated by machines.  Manumit Open Network seeks to recognize and reward these contributions.",
   },
   {
     title: "Aligning Incentives with Positive Action",
@@ -150,9 +151,12 @@ export default function AboutPage() {
               </h2>
               <div className="space-y-5 text-ink/70 text-base leading-relaxed">
                 <p>
-                  Our mission is to support individuals, families, and communities affected by
-                  injustice, oppression, inequality, and systemic barriers through education,
-                  awareness, collaboration, and meaningful action.
+                  At its core, Manumit Me Foundation serves two distinct yet interconnected missions.
+                  The first is a traditional humanitarian mission focused on advocacy, education, outreach,
+                  and support for those impacted by injustice and inequality by providing individuals
+                  and groups with the opportunity and resources to be actively engaged in making the world
+                  a better place for all. Humanitarian Mission changed to: Advocacy, education, outreach,
+                  and direct support for communities impacted by injustice and inequality.
                 </p>
                 <p>
                   At its core, Manumit Me Foundation serves two distinct yet interconnected
@@ -224,9 +228,10 @@ export default function AboutPage() {
               <span className="text-forest-gradient"> Compassion and Action</span>
             </h2>
             <p className="text-ink/65 max-w-2xl mx-auto leading-relaxed">
-              Across the world, countless individuals face barriers created by injustice,
-              inequality, and limited access to education. Many people genuinely want to help, yet
-              often lack the tools, opportunities, or financial means to become actively engaged.
+              Across the world, countless individuals face barriers created by injustice, inequality,
+              and limited access to resources.  Many people genuinely want to help to make
+              our world a better place, yet often lack the tools, opportunities, or
+              financial means to become actively engaged.
             </p>
           </SectionReveal>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12">
@@ -234,17 +239,17 @@ export default function AboutPage() {
               {
                 icon: "🌍",
                 title: "The Problem",
-                body: "Systemic barriers prevent billions of people from accessing justice, education, and economic opportunity. Passion exists, but resources rarely reach where they are needed most.",
+                body: "Systemic barriers prevent billions of people from accessing justice, education, and economic opportunity.  Passion exists to make change, but resources rarely reach where they are needed most.",
               },
               {
                 icon: "🌉",
                 title: "The Bridge",
-                body: "Manumit Me Foundation was created to help bridge that gap, empowering people through knowledge, collaboration, advocacy, technology, and innovative solutions.",
+                body: "Manumit Me Foundation was created to help bridge that gap, empowering people through knowledge, collaboration, advocacy, technology, resources, and innovative solutions.",
               },
               {
                 icon: "🌟",
                 title: "The Vision",
-                body: "Positive change should not be limited to those with wealth or influence. Every individual should have the opportunity to contribute to causes they care about and be recognized for their efforts.",
+                body: "We all have the capacities, gifts, and skills to positively contribute to society and our world.  Therefore, every individual should have the opportunity to participate in causes they care about while being recognized and rewarded for their efforts.",
               },
             ].map((item, i) => (
               <SectionReveal key={item.title} delay={i * 0.1}>
@@ -380,9 +385,10 @@ export default function AboutPage() {
             <SectionReveal delay={0.1}>
               <div className="border-l-2 border-gold/40 pl-6 py-2">
                 <p className="text-ink/75">
-                  The origins of Manumit Me trace back to{" "}
+                  The origins of Manumit Me trace back to {" "}
                   <strong className="text-ink">2020</strong>, when one of our founders launched
-                  the organization to raise awareness surrounding the incarceration of her father,
+                  the organization to raise awareness surrounding what they
+                  believe to be the unjust incarceration of her father,
                   who is serving a life sentence for a non-violent drug offense.
                 </p>
               </div>
@@ -406,7 +412,7 @@ export default function AboutPage() {
                 while receiving value for their efforts?
               </p>
               <p className="mt-4">
-                This question eventually led to the blockchain solution presented by Manumit Core.
+                This question eventually led to the blockchain solution presented by Manumit Open Network.
               </p>
             </SectionReveal>
             <SectionReveal delay={0.2}>
@@ -436,24 +442,24 @@ export default function AboutPage() {
             <div className="section-divider" />
             <h2 className="font-display text-3xl lg:text-4xl font-bold text-ink mb-6">
               Introducing{" "}
-              <span className="text-forest-gradient">Manumit Core</span>
+              <span className="text-forest-gradient">Manumit Open Network</span>
             </h2>
             <p className="text-ink/65 max-w-2xl mx-auto leading-relaxed">
               Built around a simple principle:{" "}
               <strong className="text-ink">Time + Energy = Value.</strong> Human beings create
               value every day through compassion, advocacy, education, service, mentorship,
               community engagement, and acts of support for others. Yet these contributions often
-              go uncompensated. Manumit Core seeks to change that.
+              go uncompensated. Manumit Open Network seeks to change that.
             </p>
           </SectionReveal>
 
           <SectionReveal delay={0.1} className="max-w-3xl mx-auto text-center mb-10">
             <p className="text-ink/70 leading-relaxed">
-              The project introduces a novel mining and participation model designed to reward
-              members who engage in activities that advance justice, education, community support,
-              and humanitarian causes. Rather than focusing exclusively on computational power,
-              the Manumit Core vision recognizes that some of humanity&apos;s most valuable
-              contributions are inherently human.
+              The project introduces a novel mining and participation model designed to reward members
+              who engage in activities that advance justice, education, community support,
+              and humanitarian causes.  Rather than focusing exclusively on computational power
+              or staking, the Manumit Open Network vision recognizes that some of humanity's
+              most valuable contributions are inherently human.
             </p>
           </SectionReveal>
 
@@ -471,9 +477,9 @@ export default function AboutPage() {
           <SectionReveal delay={0.2} className="text-center mb-12">
             <div className="inline-block rounded-2xl border border-gold/15 bg-gold/5 px-8 py-5 max-w-2xl">
               <p className="text-ink/75 text-sm leading-relaxed">
-                Under this model, individuals who contribute to approved mission-driven activities
-                may increase their participation and earning potential, among other things, within
-                the ecosystem. In simple terms, Manumit Core seeks to{" "}
+                Under this model, individuals who contribute to approved mission-driven activities may increase their participation and earning potential,
+                among other things, within the ecosystem.  In simple terms, Manumit Open Network
+                seeks to transform positive social action into measurable economic value.{" "}
                 <span className="text-gold font-semibold">
                   transform positive social action into measurable economic value.
                 </span>
@@ -513,7 +519,7 @@ export default function AboutPage() {
               <span className="text-forest-gradient"> Humanity</span>
             </h2>
             <div className="space-y-4 text-ink/70 leading-relaxed mb-8 text-left">
-              <p>The goal of Manumit Core is not simply to create another cryptocurrency.</p>
+              <p>The Manumit Open Network goal is not simply to create another cryptocurrency.</p>
               <p>The goal is to create a community and ecosystem where technology serves humanity rather than the other way around:</p>
               <ul className="space-y-2 ml-4">
                 {[
@@ -530,10 +536,10 @@ export default function AboutPage() {
             </div>
             <div className="rounded-2xl border border-gold/15 bg-gold/5 p-6 text-left mb-4">
               <p className="text-ink/75 leading-relaxed mb-3">
-                When you hold Manumit Core, you are part of a community and are participating in a
-                vision that seeks to align technology, community, and social impact. You are
-                supporting a community built on the belief that compassion, empathy, education,
-                and advocacy are among humanity&apos;s most valuable assets.
+                When you hold Manumit Core, you are part of a community and are participating in
+                a vision that seeks to align technology, community, and social impact.
+                You are supporting a community built on the belief that care, compassion
+                and love are among humanity's most valuable assets.
               </p>
               <p className="text-gold font-display text-xl font-bold italic text-center">
                 When you hold Manumit Core, you are holding Love.
@@ -553,12 +559,12 @@ export default function AboutPage() {
             <div className="section-divider" />
             <h2 className="font-display text-3xl lg:text-4xl font-bold text-ink mb-6">
               Join the Movement —{" "}
-              <span className="text-forest-gradient">Become a Member</span>
+              <span className="text-forest-gradient">Manumit Open Network Member</span>
             </h2>
             <p className="text-ink/70 text-lg leading-relaxed mb-4">
-              Whether you are an advocate, educator, volunteer, researcher, creator, donor,
-              developer, or simply someone who believes positive change is possible, there is a
-              place for you within the Manumit Me community.
+              Whether you are an advocate, educator, volunteer, researcher, creator, donor, developer,
+              or simply someone who believes positive change is possible, there is a place for you within
+              the Manumit community.
             </p>
             <p className="text-ink/80 font-medium mb-8">
               Together, we can educate, empower, and inspire meaningful action.
