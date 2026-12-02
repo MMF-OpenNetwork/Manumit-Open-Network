@@ -4,6 +4,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { siteConfig } from "@/data/site-config";
 import { useIsCoreRoute } from "@/lib/useIsCoreRoute";
+import { useSocialLinks } from "@/lib/hooks/useSocialLinks";
 
 const footerNav = [
   { label: "Home", href: "/" },
@@ -17,18 +18,20 @@ const footerNav = [
   { label: "Not Security", href: "/not-a-security" },
 ];
 
-const socialLinks = [
-  { label: "Twitter / X", href: siteConfig.social.twitter },
-  { label: "Telegram", href: siteConfig.social.telegram },
-  { label: "Discord", href: siteConfig.social.discord },
-  { label: "Instagram", href: siteConfig.social.instagram },
-  { label: "LinkedIn", href: siteConfig.social.linkedin },
-  { label: "YouTube", href: siteConfig.social.youtube },
-];
 
 export function Footer() {
   const year = new Date().getFullYear();
   const isCore = useIsCoreRoute();
+  const social = useSocialLinks();
+
+  const socialLinks = [
+    { label: "Twitter / X", href: social.twitter },
+    { label: "Telegram", href: social.telegram },
+    { label: "Discord", href: social.discord },
+    { label: "Instagram", href: social.instagram },
+    { label: "LinkedIn", href: social.linkedin },
+    { label: "YouTube", href: social.youtube },
+  ];
 
   const accentText = isCore ? "text-emerald-light" : "text-forest-dark";
   const heading = isCore ? "text-white/90" : "text-ink/85";

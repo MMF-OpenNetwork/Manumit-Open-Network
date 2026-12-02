@@ -6,8 +6,8 @@ const navItems = [
   { href: "/admin/members", label: "Members", icon: "♙" },
   { href: "/admin/orders", label: "Presale Orders", icon: "◇" },
   { href: "/studio", label: "Manage Projects", icon: "▤" },
+  { href: "/admin/social-media", label: "Social Media Settings", icon: "◎" },
 ];
-
 export default function AdminLayout({
   children,
 }: {

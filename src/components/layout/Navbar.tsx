@@ -10,7 +10,7 @@ import { TokenPurchaseCTA } from "@/components/ui/TokenPurchaseCTA";
 import { MembershipCTA } from "@/components/ui/MembershipCTA";
 import { ConnectWalletButton } from "@/components/ui/ConnectWalletButton";
 import { useIsCoreRoute } from "@/lib/useIsCoreRoute";
-import { siteConfig } from "@/data/site-config";
+import { useSocialLinks } from "@/lib/hooks/useSocialLinks";
 
 const navLinks = [
   { label: "Home", href: "/" },
@@ -25,6 +25,7 @@ const navLinks = [
 ];
 
 export function Navbar() {
+  const social = useSocialLinks();
   const [isScrolled, setIsScrolled] = useState(false);
   const [isMobileOpen, setIsMobileOpen] = useState(false);
   const pathname = usePathname();
@@ -203,14 +204,17 @@ export function Navbar() {
                   <TokenPurchaseCTA label="Join Presale" size="md" className="w-full" />
                 </div>
 
+
                 {/* Social links */}
                 <div className="mt-6 pt-4">
-                  <p className={`text-xs mb-3 ${isCore ? "text-white/30" : "text-ink/40"}`}>Follow us</p>
+                  <p className={`text-xs mb-3 ${isCore ? "text-white/30" : "text-ink/40"}`}>
+                    Follow us
+                  </p>
                   <div className="flex gap-3">
                     {[
-                      { label: "Twitter/X", href: siteConfig.social.twitter, icon: "𝕏" },
-                      { label: "Telegram", href: siteConfig.social.telegram, icon: "✈" },
-                      { label: "Discord", href: siteConfig.social.discord, icon: "💬" },
+                      { label: "Twitter/X", href: social.twitter, icon: "𝕏" },
+                      { label: "Telegram", href: social.telegram, icon: "✈" },
+                      { label: "Discord", href: social.discord, icon: "💬" },
                     ].map((s) => (
                       <a
                         key={s.label}
@@ -219,7 +223,7 @@ export function Navbar() {
                         rel="noopener noreferrer"
                         aria-label={s.label}
                         className={`w-9 h-9 flex items-center justify-center rounded-lg border transition-all text-sm
-                          ${isCore
+          ${isCore
                             ? "bg-white/5 text-white/60 border-white/8 hover:bg-emerald/10 hover:text-emerald-light"
                             : "bg-ink/5 text-ink/60 border-ink/10 hover:bg-forest/10 hover:text-forest-dark"
                           }`}
@@ -229,6 +233,7 @@ export function Navbar() {
                     ))}
                   </div>
                 </div>
+
               </nav>
             </motion.div>
           </>
