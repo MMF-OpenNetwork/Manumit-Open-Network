@@ -18,7 +18,7 @@ export default async function FaqPage() {
   const sanityFaq = await client.fetch(faqQuery);
 
   // Use Sanity data if available, otherwise fallback to local hardcoded data
-  const faqItems = sanityFaq && sanityFaq.length > 0 ? sanityFaq : localFaqItems;
+  const faqItems = localFaqItems;
 
   // Group FAQ items by category
   const categories = Array.from(new Set(faqItems.map((f: any) => f.category || "General")));

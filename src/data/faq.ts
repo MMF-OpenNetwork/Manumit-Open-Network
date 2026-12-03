@@ -41,19 +41,19 @@ export const faqItems: FaqItem[] = [
     category: "Participation",
     question: "How do I participate in the presale?",
     answer:
-      "Round 1 opens on September 21, 2026 and runs to December 21, 2026. Round 2 follows immediately, from December 21, 2026 to July 9, 2028. When a round is open, connect an Ethereum wallet on the presale page, choose ETH, USDT or USDC, enter the amount of MMC you want, and confirm the transaction. Join our waitlist to be notified the moment Round 1 opens.",
+      "Round 1 opens on December 7, 2026 and runs to March 6, 2027. Round 2 follows immediately, from March 6, 2027 to July 9, 2028. When a round is open, connect an Ethereum wallet on the presale page, choose USDT, USDC, Dai and NowPayment(Checkout) enter the amount of MMC you want, and confirm the transaction. Join our waitlist to be notified the moment Round 1 opens.",
   },
   {
     category: "Participation",
     question: "When can I sell or transfer the MMC I buy?",
     answer:
-      "Tokens purchased in the presale are delivered to your wallet immediately, but they cannot be transferred or sold until July 9, 2028. This lockup is enforced by the token contract itself, not by policy — any transfer attempted before that date will be rejected on-chain. Please make sure you are comfortable with that before purchasing.",
+      "Tokens purchased in the presale are delivered to your wallet immediately, Round 1 MMC can be transfered, but Round 2 MMC cannot be transferred or sold until July 9, 2028. This lockup is enforced by the token contract itself, not by policy — any transfer attempted before that date will be rejected on-chain. Please make sure you are comfortable with that before purchasing.",
   },
   {
     category: "Participation",
     question: "Is there a minimum purchase amount?",
     answer:
-      "No. The presale contract does not enforce a minimum purchase or a maximum per wallet — you can buy any amount while a round is open and tokens remain. You will still need enough ETH in your wallet to cover the network gas fee for the transaction.",
+      "No. The presale contract does not enforce a minimum purchase or a maximum per wallet — you can buy any amount while a round is open and tokens remain. You will still need enough ETH in your wallet to cover the network gas fee for the transaction. However, NOWPayments has a minimum payment limit of $10.00.",
   },
   {
     category: "Participation",

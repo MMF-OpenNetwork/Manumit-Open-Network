@@ -74,7 +74,7 @@ export default function ContactPage() {
             <p className="text-ink/65 max-w-xl mx-auto text-lg">
               Whether you&apos;re an investor, community advocate, or potential
               partner — we&apos;d love to hear from you. The presale opens
-              September 21, 2026.
+              December 7, 2027.
             </p>
           </SectionReveal>
         </div>
@@ -279,11 +279,11 @@ export default function ContactPage() {
                   </p>
 
                   <p className="text-gold font-display font-bold text-xl mb-3">
-                    December 7, 2026
+                    December 7, 2027
                   </p>
 
                   <p className="text-ink/60 text-xs">
-                    Round 2 opens December 21, 2026
+                    Round 2 opens  March 7, 2027
                   </p>
                 </div>
 
@@ -299,13 +299,13 @@ export default function ContactPage() {
                         label: "Twitter / X",
                         href: social.twitter,
                         icon: "𝕏",
-                        desc: "@manumit_me",
+                        desc: "Follow us on X",
                       },
                       {
                         label: "Telegram",
                         href: social.telegram,
                         icon: "✈",
-                        desc: "t.me/manumitme",
+                        desc: "Let's connect us on TG",
                       },
                       {
                         label: "Discord",
@@ -317,7 +317,7 @@ export default function ContactPage() {
                         label: "Instagram",
                         href: social.instagram,
                         icon: "📸",
-                        desc: "@manumit_me",
+                        desc: "Follow us on the Instagram",
                       },
                     ].map((s) => (
                       <a

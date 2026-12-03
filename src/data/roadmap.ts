@@ -21,7 +21,7 @@ export const roadmapPhases: RoadmapPhase[] = [
   {
     phase: 1,
     title: "Foundation & Token Creation",
-    quarter: "Q2–Q3 2026",
+    quarter: "Q3 2026",
     status: "active",
     icon: "🏛️",
     summary:
@@ -37,29 +37,29 @@ export const roadmapPhases: RoadmapPhase[] = [
   {
     phase: 2,
     title: "Presale Round 1",
-    quarter: "December 7, 2026",
+    quarter: "December 7, 2027",
     status: "upcoming",
     icon: "🚀",
     summary:
-      "Opening the presale to early supporters and community builders who share our mission.",
+      "Round 1 will be offered to early investors and buyers at a lower price than Round 2, and the tokens are freely transferable.",
     milestones: [
-      "Open Round 1 at $0.10 per MMC (1.5 Billion MMC presale pool)",
+      "Open Round 1 at $0.10 per MMC (1B MMC)",
       "Community building and awareness campaign",
       "Publish whitepaper",
       "Expand partnerships and advisors",
       "Grow social media presence",
       "Gather early supporters and contributors",
     ],
-    highlight: "📅 December 7, 2026: Presale Round 1 Opens",
+    highlight: "📅 December 7, 2027: Presale Round 1 Opens",
   },
   {
     phase: 3,
     title: "Presale Round 2",
-    quarter: "March 7, 2026",
+    quarter: "March 6, 2026",
     status: "upcoming",
     icon: "🌐",
     summary:
-      "Round 2 opens at a higher price, the remaining presale pool stays available, and marketing expands globally.",
+      "Round 2 will be offered to investors and buyers at a higher price, and the tokens will remain locked until August 10, 2028.",
     milestones: [
       "Round 2 begins at $0.12 per MMC",
       "Remaining presale pool carries over from Round 1",
@@ -68,7 +68,7 @@ export const roadmapPhases: RoadmapPhase[] = [
       "Marketing expansion",
       "Exchange preparation",
     ],
-    highlight: "📅 December 21, 2026: Presale Round 2 Opens",
+    highlight: "📅 December 21, 2027: Presale Round 2 Opens",
   },
   {
     phase: 4,
@@ -124,7 +124,7 @@ export const roadmapPhases: RoadmapPhase[] = [
 
 /** Milestone events for the milestone banner */
 export const milestoneEvents = [
-  { date: "December 7, 2026", label: "Presale Round 1 Opens" },
-  { date: "March 7, 2026", label: "Presale Round 2 Opens" },
+  { date: "December 7, 2027", label: "Presale Round 1 Opens" },
+  { date: "March 6, 2027", label: "Presale Round 2 Opens" },
   { date: "July 9, 2028", label: "Presale MMC Unlocks" },
 ];

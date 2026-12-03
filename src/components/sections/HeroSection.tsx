@@ -109,7 +109,7 @@ export function HeroSection() {
                 <span className="text-emerald-dark text-sm font-medium">
                   Round 1 opens <strong className="text-ink">December 7, 2026</strong>
                   <span className="text-ink/40 mx-2">·</span>
-                  Round 2 opens <strong className="text-ink">March  7, 2027</strong>
+                  Round 2 opens <strong className="text-ink">March  6, 2027</strong>
                 </span>
               </div>
             </motion.div>

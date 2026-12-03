@@ -5,7 +5,7 @@
  * on Ethereum mainnet — they are not editorial figures:
  *
  *   TOTAL_SUPPLY()       6,000,000,000 MMC
- *   PRESALE_ALLOCATION() 1,500,000,000 MMC (held by the presale contract)
+ *   PRESALE_ALLOCATION() 2,000,000,000 MMC (held by the presale contract)
  *   ROUND1_PRICE()       100000  → $0.10   ROUND2_PRICE() 120000 → $0.12
  *
  * The split of the remaining 4,500,000,000 MMC has not been published by the
@@ -24,25 +24,25 @@ export const tokenomics = {
   unallocatedSupply: 4_500_000_000,
 
   /** Presale purchases are locked on-chain until 9 July 2028. */
-  lockedAllocation: 1_500_000_000,
+  lockedAllocation: 1_000_000_000,
 
   /** Allocation breakdown, drives the donut chart and table on /token */
   breakdown: [
     {
-      label: "Presale Allocation",
+      label: "Presale",
       percentage: 25,
       tokens: 1_500_000_000,
       color: "#00A86B",
       lockup:
-        "Already transferred to the presale contract. Tokens bought in the presale cannot be transferred until July 9, 2028 — enforced by the token contract itself.",
+        "Tokens purchased in Presale Round 1 can be transferred, but tokens from Round 2 cannot be transferred until August 10, 2028.",
     },
     {
-      label: "Foundation / Owner",
+      label: "Foundation",
       percentage: 75,
       tokens: 4_500_000_000,
       color: "#D4AF37",
       lockup:
-        "Held by the Foundation/owner wallet, outside the presale contract. Not subject to the presale lockup — this allocation is unlocked.",
+        "The foundation allocation will be used later for staking rewards, development, etc., with prior notice.",
     },
   ],
 
@@ -51,20 +51,20 @@ export const tokenomics = {
     {
       stage: "Round 1",
       status: "upcoming" as const,
-      date: "Sep 16, 2026 – Dec 16, 2026",
-      allocation: "Shared 1.5B MMC pool",
-      price: "$0.10 · 0.00005 ETH",
-      minPurchase: "None",
-      bonus: "None",
+      date: "Dec 7, 2026 – March 6, 2027",
+      allocation: "500M MMC",
+      price: "$0.10",
+      minPurchase: "$10.00",
+      bonus: "NA",
     },
     {
       stage: "Round 2",
       status: "upcoming" as const,
-      date: "Dec 17, 2026 – Jul 9, 2028",
-      allocation: "Shared 1.5B MMC pool",
-      price: "$0.12 · 0.00006 ETH",
-      minPurchase: "None",
-      bonus: "None",
+      date: "March 6, 2026 – Jul 9, 2028",
+      allocation: "1B MMC",
+      price: "$0.12",
+      minPurchase: "$10.00",
+      bonus: "NA",
     },
   ],
 
@@ -72,8 +72,8 @@ export const tokenomics = {
   blockchain: {
     network: "Ethereum",
     standard: "ERC-20",
-    contractAddress: "0xc712dd47a3370d2787260a1b487b8c61dbabf382",
-    presaleAddress: "0x6d1d8787849d93044943d678e2e864017de65701",
+    contractAddress: "0xe0DdbbbF0a06582b413B4111e0C760A2c57C4Cd0",
+    presaleAddress: "0xc35A5169609d6Ef942C92D3e507350552660E50D",
     decimals: 18,
     ticker: "MMC",
   },

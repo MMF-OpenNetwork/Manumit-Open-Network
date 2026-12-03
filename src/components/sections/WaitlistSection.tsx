@@ -108,7 +108,7 @@ export function WaitlistSection() {
             <p className={`text-base mb-10 max-w-lg mx-auto ${bodyMuted}`}>
               Presale access, whitepaper early release, and priority onboarding, reserved for
               waitlist members. Round 1 opens{" "}
-              <span className={`font-semibold ${accentText}`}>September 21, 2026</span>.
+              <span className={`font-semibold ${accentText}`}>December 7, 2026</span>.
             </p>
           </SectionReveal>
 

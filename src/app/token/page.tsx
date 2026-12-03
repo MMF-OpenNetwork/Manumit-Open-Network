@@ -268,7 +268,7 @@ export default function TokenPage() {
 
           <div className="space-y-4">
             {[
-              { step: "01", title: "Join the Waitlist", body: "Register your name and email below to secure priority access and be notified the moment Round 1 opens on September 21, 2026." },
+              { step: "01", title: "Join the Waitlist", body: "Register your name and email below to secure priority access and be notified the moment Round 1 opens on December 7, 2026." },
               { step: "02", title: "Read the Whitepaper", body: "Understand the full mission, tokenomics, and roadmap before committing. We believe informed participants make better community members." },
               { step: "03", title: "Set Up an Ethereum Wallet", body: "You&apos;ll need an ERC-20-compatible wallet (e.g. MetaMask, Coinbase Wallet) with an Ethereum address to receive MMC tokens." },
               { step: "04", title: "Wait for the Sale Announcement", body: "Waitlist members receive detailed payment instructions and supported methods directly via email before the sale opens." },

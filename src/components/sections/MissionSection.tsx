@@ -116,11 +116,11 @@ export function MissionSection() {
               </div>
               <div className="grid grid-cols-1 gap-3">
                 {[
-                  { letter: "M", title: "Membership", body: "We believe in supporting efforts that promote freedom, dignity, empowerment, and the removal of unjust barriers." },
-                  { letter: "A", title: "Activity", body: "We believe in accepting responsibility for one's actions, decisions, and commitments." },
-                  { letter: "C", title: "Calculation", body: "We believe that people must earn trust through honesty, consistency, and ethical conduct." },
-                  { letter: "T", title: "Tracking", body: "We reject deliberate deception, and endeavor to engage in good-faith dialogue, and are forever in the pursuit of truth." },
-                  { letter: "S", title: "System", body: "We acknowledge that meaningful change often requires personal effort, time, resources, and service." },
+                  { letter: "M", title: "Manumission", body: "We believe in freedom, dignity, empowerment, and the removals of unjust barriers." },
+                  { letter: "A", title: "Accountability", body: "We believe in personal responsibility and seeking lawful accountability for acts of injustice, oppression, corruption, and abuse." },
+                  { letter: "C", title: "Credibility", body: "We believe that trust is earned through honesty, transparency, ethical conduct, and the creation and sharing of reliable, verifiable information." },
+                  { letter: "T", title: "Truth", body: "We believe in the pursuit of truth, remaining informed, rejecting deliberate deception, and helping to bring awareness to activities consistent with the mission of Manumit." },
+                  { letter: "S", title: "Sacrifice", body: "We believe that making our world better for all often requires personal effort, service, time, resources, and dedication." },
                 ].map((item) => (
                   <div
                     key={item.letter}
