@@ -60,7 +60,7 @@ export const tokenomics = {
     {
       stage: "Round 2",
       status: "upcoming" as const,
-      date: "March 6, 2026 – Jul 9, 2028",
+      date: "March 6, 2027 – Jul 9, 2028",
       allocation: "1B MMC",
       price: "$0.12",
       minPurchase: "$10.00",
