@@ -21,7 +21,7 @@ export const roadmapPhases: RoadmapPhase[] = [
   {
     phase: 1,
     title: "Foundation & Token Creation",
-    quarter: "Q3 2026",
+    quarter: "Q3-Q4 2026",
     status: "active",
     icon: "🏛️",
     summary:
@@ -37,7 +37,7 @@ export const roadmapPhases: RoadmapPhase[] = [
   {
     phase: 2,
     title: "Presale Round 1",
-    quarter: "December 7, 2027",
+    quarter: "December 7, 2026",
     status: "upcoming",
     icon: "🚀",
     summary:
@@ -55,7 +55,7 @@ export const roadmapPhases: RoadmapPhase[] = [
   {
     phase: 3,
     title: "Presale Round 2",
-    quarter: "March 6, 2026",
+    quarter: "March 6, 2027",
     status: "upcoming",
     icon: "🌐",
     summary:
