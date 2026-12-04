@@ -19,10 +19,15 @@ const navLinks = [
   { label: "Presale", href: "/presale" },
   { label: "Roadmap", href: "/roadmap" },
   { label: "Donate", href: "/donate" },
-  { label: "How to Get Started", href: "/how-to-get-started" },
   { label: "Whitepaper", href: "/whitepaper" },
   { label: "FAQ", href: "/faq" },
   { label: "Contact", href: "/contact" },
+];
+
+const mobileNavLinks = [
+  ...navLinks.slice(0, 6),
+  { label: "How to Get Started", href: "/how-to-get-started" },
+  ...navLinks.slice(6),
 ];
 
 export function Navbar() {
@@ -171,7 +176,7 @@ export function Navbar() {
               {/* Drawer links */}
               <nav className="p-5">
                 <ul className="space-y-1" role="list">
-                  {navLinks.map((link, i) => {
+                  {mobileNavLinks.map((link, i) => {
                     const isActive = pathname === link.href;
                     return (
                       <motion.li
