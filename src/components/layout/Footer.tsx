@@ -52,7 +52,7 @@ export function Footer() {
             <Link href="/" className="flex items-center gap-3 mb-4" aria-label="Manumit Me Foundation">
               <div className="relative w-12 h-12">
                 <Image
-                  src="/logos/foundation-logo.png"
+                  src="/logos/manumit-me-foundation-logo.png"
                   alt="Manumit Me Foundation"
                   fill
                   className="object-contain"
