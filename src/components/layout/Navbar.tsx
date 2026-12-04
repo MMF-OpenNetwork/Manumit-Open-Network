@@ -19,6 +19,7 @@ const navLinks = [
   { label: "Presale", href: "/presale" },
   { label: "Roadmap", href: "/roadmap" },
   { label: "Donate", href: "/donate" },
+  { label: "How to Get Started", href: "/how-to-get-started" },
   { label: "Whitepaper", href: "/whitepaper" },
   { label: "FAQ", href: "/faq" },
   { label: "Contact", href: "/contact" },
@@ -57,7 +58,7 @@ export function Navbar() {
           <Link href="/" className="flex items-center gap-3 group" aria-label="Manumit Me Foundation home">
             <div className="relative w-18 h-18 flex-shrink-0">
               <Image
-                src="/logos/foundation-logo.png"
+                src="/logos/token-logo-white-transparent.png"
                 alt="Manumit Me Foundation"
                 fill
                 className="object-contain"

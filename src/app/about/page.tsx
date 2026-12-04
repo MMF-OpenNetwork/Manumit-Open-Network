@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import { SectionReveal } from "@/components/ui/SectionReveal";
-import { TokenPurchaseCTA } from "@/components/ui/TokenPurchaseCTA";
 import { Button } from "@/components/ui/Button";
 
 export const metadata: Metadata = {
@@ -570,7 +569,15 @@ export default function AboutPage() {
               Together, we can educate, empower, and inspire meaningful action.
             </p>
             <div className="flex flex-wrap justify-center gap-4 mb-10">
-              <TokenPurchaseCTA label="Join the Waitlist" action="waitlist" size="lg" />
+              <Button
+                variant="primary"
+                size="lg"
+                href="/how-to-get-started"
+                isExternal={false}
+              >
+                How to Get Started →
+              </Button>
+
               <Button variant="secondary" size="lg" href="/whitepaper" isExternal={false}>
                 Read the Whitepaper
               </Button>

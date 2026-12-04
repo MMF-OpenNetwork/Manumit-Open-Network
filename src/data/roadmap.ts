@@ -126,5 +126,5 @@ export const roadmapPhases: RoadmapPhase[] = [
 export const milestoneEvents = [
   { date: "December 7, 2027", label: "Presale Round 1 Opens" },
   { date: "March 6, 2027", label: "Presale Round 2 Opens" },
-  { date: "July 9, 2028", label: "Presale MMC Unlocks" },
+  { date: "August 10, 2028", label: "Presale MMC Unlocks" },
 ];

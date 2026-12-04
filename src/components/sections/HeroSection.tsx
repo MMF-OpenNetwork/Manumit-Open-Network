@@ -2,7 +2,6 @@
 
 import { motion, Variants } from "framer-motion";
 import Image from "next/image";
-import { TokenPurchaseCTA } from "@/components/ui/TokenPurchaseCTA";
 import { Button } from "@/components/ui/Button";
 import { siteConfig } from "@/data/site-config";
 
@@ -90,7 +89,15 @@ export function HeroSection() {
 
             {/* CTA buttons */}
             <motion.div variants={itemVariants} className="flex flex-wrap gap-4 mb-10">
-              <TokenPurchaseCTA label="Join the Waitlist" action="waitlist" size="lg" />
+              <Button
+                variant="primary"
+                size="lg"
+                href="/how-to-get-started"
+                isExternal={false}
+              >
+                How to Get Started →
+              </Button>
+
               <Button
                 variant="secondary"
                 size="lg"

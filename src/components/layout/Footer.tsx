@@ -12,6 +12,7 @@ const footerNav = [
   { label: "Token", href: "/token" },
   { label: "Roadmap", href: "/roadmap" },
   { label: "Donate", href: "/donate" },
+  { label: "How to Get Started", href: "/how-to-get-started" },
   { label: "Whitepaper", href: "/whitepaper" },
   { label: "FAQ", href: "/faq" },
   { label: "Contact", href: "/contact" },
@@ -147,11 +148,10 @@ export function Footer() {
             </p>
             <Link
               href="/not-a-security"
-              className={`inline-block mt-3 text-xs font-semibold transition-colors ${
-                isCore
+              className={`inline-block mt-3 text-xs font-semibold transition-colors ${isCore
                   ? "text-emerald-light/80 hover:text-emerald-light"
                   : "text-forest-dark/80 hover:text-forest-dark"
-              }`}
+                }`}
             >
               Read our full position on why MMC is not a security →
             </Link>

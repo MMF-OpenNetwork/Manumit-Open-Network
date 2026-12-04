@@ -18,7 +18,7 @@ export const tokenomics = {
   totalSupply: 6_000_000_000,
 
   /** Held by the presale contract and sold across both rounds. */
-  presaleAllocation: 1_500_000_000,
+  presaleAllocation: 2_000_000_000,
 
   /** Everything outside the presale. Breakdown pending. */
   unallocatedSupply: 4_500_000_000,
@@ -29,17 +29,17 @@ export const tokenomics = {
   /** Allocation breakdown, drives the donut chart and table on /token */
   breakdown: [
     {
-      label: "Presale",
-      percentage: 25,
-      tokens: 1_500_000_000,
+      label: "Foundation",
+      percentage: 66.67,
+      tokens: 4_000_000_000,
       color: "#00A86B",
       lockup:
         "Tokens purchased in Presale Round 1 can be transferred, but tokens from Round 2 cannot be transferred until August 10, 2028.",
     },
     {
-      label: "Foundation",
-      percentage: 75,
-      tokens: 4_500_000_000,
+      label: "Presale",
+      percentage: 33.44,
+      tokens: 2_000_000_000,
       color: "#D4AF37",
       lockup:
         "The foundation allocation will be used later for staking rewards, development, etc., with prior notice.",
@@ -61,7 +61,7 @@ export const tokenomics = {
       stage: "Round 2",
       status: "upcoming" as const,
       date: "March 6, 2027 – Jul 9, 2028",
-      allocation: "1B MMC",
+      allocation: "1.5B MMC",
       price: "$0.12",
       minPurchase: "$10.00",
       bonus: "NA",
