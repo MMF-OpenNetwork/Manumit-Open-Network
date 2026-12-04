@@ -28,6 +28,8 @@ const mobileNavLinks = [
   ...navLinks.slice(0, 6),
   { label: "How to Get Started", href: "/how-to-get-started" },
   ...navLinks.slice(6),
+  { label: "Privacy Policy", href: "/privacy-policy.pdf" },
+  { label: "Terms & Conditions", href: "/terms-and-conditions.pdf" },
 ];
 
 export function Navbar() {
@@ -187,6 +189,8 @@ export function Navbar() {
                       >
                         <Link
                           href={link.href}
+                          target={link.href.endsWith(".pdf") ? "_blank" : undefined}
+                          rel={link.href.endsWith(".pdf") ? "noopener noreferrer" : undefined}
                           className={`block px-4 py-3 rounded-xl text-sm font-medium transition-all
                             ${isActive
                               ? isCore

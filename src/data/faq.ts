@@ -105,7 +105,7 @@ export const faqItems: FaqItem[] = [
     category: "Technical",
     question: "Where can I find the contract address?",
     answer:
-      "MANUMIT CORE (MMC) is deployed on Ethereum mainnet at 0xc712dd47a3370d2787260a1b487b8c61dbabf382, and the presale contract is at 0x6d1d8787849d93044943d678e2e864017de65701. Both are source-verified on Etherscan and linked from the token and presale pages, so you can read the exact code that is running. Never trust a contract address shared via DMs or unofficial channels, always verify on this official website.",
+      "MANUMIT CORE (MMC) is deployed on Ethereum mainnet at 0xe0DdbbbF0a06582b413B4111e0C760A2c57C4Cd0, and the presale contract is at 0xc35A5169609d6Ef942C92D3e507350552660E50D. Both are source-verified on Etherscan and linked from the token and presale pages, so you can read the exact code that is running. Never trust a contract address shared via DMs or unofficial channels, always verify on this official website.",
   },
 
   // Legal / Risk
