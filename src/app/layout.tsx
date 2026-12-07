@@ -1,7 +1,12 @@
 
 import type { Metadata } from "next";
+import { headers } from "next/headers";
 import "./globals.css";
-import { SiteChrome } from "@/components/layout/SiteChrome";
+
+import { Navbar } from "@/components/layout/Navbar";
+import { Footer } from "@/components/layout/Footer";
+import { WaitlistModal } from "@/components/ui/WaitlistModal";
+import { MembershipModal } from "@/components/ui/MembershipModal";
 import { Web3Provider } from "@/components/providers/Web3Provider";
 import { siteConfig } from "@/data/site-config";
 
@@ -48,27 +53,28 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: `${siteConfig.name} | MMC Token`,
-    description:
-      "Compassion Multiplied. Join the MANUMIT CORE presale waitlist.",
+    description: "Compassion Multiplied. Join the MANUMIT CORE presale.",
     images: [`${siteConfig.url}/og-image.png`],
     creator: "@manumitme",
   },
   robots: {
     index: true,
     follow: true,
-    googleBot: {
-      index: true,
-      follow: true,
-    },
+    googleBot: { index: true, follow: true },
   },
   metadataBase: new URL(siteConfig.url),
 };
 
-export default function RootLayout({
+export default async function RootLayout({
   children,
 }: {
   children: React.ReactNode;
 }) {
+  const requestHeaders = await headers();
+
+  const isMaintenancePage =
+    requestHeaders.get("x-maintenance-page") === "1";
+
   return (
     <html lang="en" className="scroll-smooth">
       <head>
@@ -84,10 +90,26 @@ export default function RootLayout({
         />
       </head>
 
-      <body className="antialiased bg-coin-black text-white min-h-screen">
-        <Web3Provider>
-          <SiteChrome>{children}</SiteChrome>
-        </Web3Provider>
+      <body className="antialiased bg-coin-black text-white min-h-screen flex flex-col">
+        {isMaintenancePage ? (
+          children
+        ) : (
+          <Web3Provider>
+            <Navbar />
+
+            <main className="flex-grow" id="main-content">
+              {children}
+            </main>
+
+            <Footer />
+
+            {/* Global waitlist modal */}
+            <WaitlistModal />
+
+            {/* Global membership modal */}
+            <MembershipModal />
+          </Web3Provider>
+        )}
       </body>
     </html>
   );
