@@ -198,7 +198,7 @@ export function PresaleWidget() {
   const shouldReduceMotion = useReducedMotion();
 
   const [amount, setAmount] = useState("");
-  const [methodId, setMethodId] = useState(CRYPTO_CHECKOUT_METHOD.id);
+  const [methodId, setMethodId] = useState("usdt");
   const [message, setMessage] = useState("");
   const [lastAction, setLastAction] = useState<"approve" | "buy" | null>(null);
   const [mountedAt] = useState(() => Date.now());
@@ -345,7 +345,11 @@ export function PresaleWidget() {
 
   /* ---------- on-chain price of 1 MMC in the payment token ---------- */
 
-  const { data: tokenPrice } = useReadContract({
+  const {
+  data: tokenPrice,
+  error: tokenPriceError,
+  isLoading: tokenPriceLoading,
+} = useReadContract({
     ...presale,
     functionName: "currentTokenPrice",
     args: method.address ? [method.address as `0x${string}`] : undefined,
@@ -355,6 +359,16 @@ export function PresaleWidget() {
     },
   });
   const pricePerMmc = (tokenPrice as bigint | undefined) ?? 0n;
+  useEffect(() => {
+  console.log("MMC USDT PRICE DIAGNOSTIC", {
+    paymentMethod: method.id,
+    paymentToken: method.address,
+    chainId: activeChain.id,
+    tokenPrice: tokenPrice?.toString(),
+    loading: tokenPriceLoading,
+    error: tokenPriceError?.message,
+  });
+}, [method, tokenPrice, tokenPriceLoading, tokenPriceError]);
 
   /* ---------- amounts ---------- */
 
