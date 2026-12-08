@@ -30,9 +30,7 @@ export function proxy(request: NextRequest) {
             return NextResponse.next();
           }
         }
-      } catch {
-        // Invalid credentials
-      }
+      } catch {}
     }
 
     return new NextResponse("Authentication required.", {
@@ -43,7 +41,12 @@ export function proxy(request: NextRequest) {
     });
   }
 
-  // Block API requests during maintenance
+  // Allow the maintenance page itself
+  if (pathname === "/maintenance") {
+    return NextResponse.next();
+  }
+
+  // Block API requests
   if (pathname.startsWith("/api/")) {
     return NextResponse.json(
       { message: "Website under maintenance." },
@@ -51,27 +54,9 @@ export function proxy(request: NextRequest) {
     );
   }
 
-  // Pass maintenance header to the layout
-  const requestHeaders = new Headers(request.headers);
-  requestHeaders.set("x-maintenance-page", "1");
-
-  // Allow maintenance page to load without a redirect loop
-  if (pathname === "/maintenance") {
-    return NextResponse.next({
-      request: {
-        headers: requestHeaders,
-      },
-    });
-  }
-
-  // Show maintenance page for every other visitor
+  // Send all visitors to maintenance
   return NextResponse.rewrite(
-    new URL("/maintenance", request.url),
-    {
-      request: {
-        headers: requestHeaders,
-      },
-    }
+    new URL("/maintenance", request.url)
   );
 }
 
