@@ -104,7 +104,7 @@ const MAINNET: NetworkConfig = {
   token: "0xe0DdbbbF0a06582b413B4111e0C760A2c57C4Cd0",
   presale: "0xc35A5169609d6Ef942C92D3e507350552660E50D",
   explorer: "https://etherscan.io",
-  unlockDate: "2028-08-10T00:00:01Z",
+  unlockDate: "2028-07-09T00:00:00Z",
   rounds: [
     {
       round: 1,
@@ -112,8 +112,8 @@ const MAINNET: NetworkConfig = {
       description: "Opening round at the lowest price tier.",
       priceUsd: 0.1,
       priceEth: 0.00005,
-      start: "2026-12-07T00:00:00Z",
-      end: "2027-03-06T00:00:00Z",
+      start: "2026-09-21T00:00:00Z",
+      end: "2026-12-21T23:59:59Z",
     },
     {
       round: 2,
@@ -121,8 +121,8 @@ const MAINNET: NetworkConfig = {
       description: "Final presale round before public listing.",
       priceUsd: 0.12,
       priceEth: 0.00006,
-      start: "2027-03-06T00:00:01Z",
-      end: "2028-07-09T00:00:00Z",
+      start: "2026-12-21T00:00:00Z",
+      end: "2028-07-09T23:59:59Z",
     },
   ],
   payments: [
