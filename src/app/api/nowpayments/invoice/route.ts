@@ -23,7 +23,13 @@ export async function POST(req: Request) {
   let price6: bigint;
   try {
     price6 = await client.readContract({ address: PRESALE, abi, functionName: "currentPrice" });
-  } catch {
+  } catch (err) {
+    console.error("currentPrice failed", {
+      presale: PRESALE,
+      rpc: process.env.RPC_URL ? "set" : "MISSING",
+      chainId: activeChain.id,
+      err,
+    });
     return NextResponse.json({ error: "Presale is not active" }, { status: 409 });
   }
 
