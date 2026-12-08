@@ -4,10 +4,15 @@ import { createPublicClient, http, isAddress, parseAbi, parseUnits } from "viem"
 import { activeChain } from "@/lib/chain";
 import { db } from "@/server/db";
 
-const PRESALE = process.env.PRESALE_ADDRESS as `0x${string}`;
+const PRESALE = (process.env.PRESALE_ADDRESS ??
+  process.env.NEXT_PUBLIC_PRESALE_CONTRACT_ADDRESS) as `0x${string}`;
 const MIN_USD_CENTS = 1000n;
 
-const client = createPublicClient({ chain: activeChain, transport: http(process.env.RPC_URL) });
+const client = createPublicClient({
+  chain: activeChain,
+  transport: http(process.env.RPC_URL ?? process.env.NEXT_PUBLIC_RPC_URL),
+});
+
 const abi = parseAbi(["function currentPrice() view returns (uint256)"]);
 
 export async function POST(req: Request) {
@@ -26,7 +31,7 @@ export async function POST(req: Request) {
   } catch (err) {
     console.error("currentPrice failed", {
       presale: PRESALE,
-      rpc: process.env.RPC_URL ? "set" : "MISSING",
+      rpc: (process.env.RPC_URL ?? process.env.NEXT_PUBLIC_RPC_URL) ? "set" : "MISSING",
       chainId: activeChain.id,
       err,
     });
