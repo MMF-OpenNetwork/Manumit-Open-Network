@@ -118,7 +118,9 @@ export async function POST(req: Request) {
       address: PRESALE, abi, functionName: "quoteOffchainForRound", args: [usd6, round],
     });
 
-    const account = privateKeyToAccount(process.env.PROCESSOR_PRIVATE_KEY as `0x${string}`);
+    const rawKey = (process.env.PROCESSOR_PRIVATE_KEY ?? "").trim();
+    const account = privateKeyToAccount((rawKey.startsWith("0x") ? rawKey : `0x${rawKey}`) as `0x${string}`);
+
     const wallet = createWalletClient({ account, chain: activeChain, transport: http(RPC) });
     const hash = await wallet.writeContract({
       address: PRESALE,
