@@ -198,7 +198,7 @@ export function PresaleWidget() {
   const shouldReduceMotion = useReducedMotion();
 
   const [amount, setAmount] = useState("");
-  const [methodId, setMethodId] = useState(CRYPTO_CHECKOUT_METHOD.id);
+  const [methodId, setMethodId] = useState("usdt");
   const [message, setMessage] = useState("");
   const [lastAction, setLastAction] = useState<"approve" | "buy" | null>(null);
   const [mountedAt] = useState(() => Date.now());
@@ -255,7 +255,11 @@ export function PresaleWidget() {
   const maxPresale = big("MAX_PRESALE");
   const totalSold = big("totalSold");
   const inventory = big("presaleInventory");
-  const progressPct = maxPresale > 0n ? Number((totalSold * 10000n) / maxPresale) / 100 : 0;
+  const progressPct = maxPresale > 0n ? (Number(totalSold) / Number(maxPresale)) * 100 : 0;
+  const barWidth = progressPct > 0 ? Math.max(progressPct, 1) : 0; // always visible once anything has sold
+  const progressLabel =
+    
+  progressPct === 0 ? "0%" : progressPct < 0.01 ? "<0.01%" : `${progressPct.toFixed(2)}%`;
   const isSoldOut = maxPresale > 0n && totalSold >= maxPresale;
 
   const rounds = useMemo(
@@ -582,20 +586,20 @@ export function PresaleWidget() {
     wrongNetwork ||
     (isOffchain
       ? isLive &&
-        !isSoldOut &&
-        mmcBase > 0n &&
-        usdValue >= MIN_CHECKOUT_USD &&
-        !overLimit &&
-        !checkingOut
+      !isSoldOut &&
+      mmcBase > 0n &&
+      usdValue >= MIN_CHECKOUT_USD &&
+      !overLimit &&
+      !checkingOut
       : isLive &&
-        !isSoldOut &&
-        (!configLoaded || configured) &&
-        methodEnabled &&
-        mmcBase > 0n &&
-        cost > 0n &&
-        !overLimit &&
-        !insufficientFunds &&
-        !busy);
+      !isSoldOut &&
+      (!configLoaded || configured) &&
+      methodEnabled &&
+      mmcBase > 0n &&
+      cost > 0n &&
+      !overLimit &&
+      !insufficientFunds &&
+      !busy);
 
   const lastUpdated = dataUpdatedAt ? new Date(dataUpdatedAt) : null;
   const lockApplies = shownRound.locked;
@@ -699,7 +703,7 @@ export function PresaleWidget() {
                 <div className="h-3 rounded-full bg-white/8 overflow-hidden">
                   <motion.div
                     initial={{ width: 0 }}
-                    animate={{ width: `${isLoading ? 0 : progressPct}%` }}
+                    animate={{ width: `${isLoading ? 0 : barWidth}%` }}
                     transition={{ duration: shouldReduceMotion ? 0 : 0.8, ease: "easeOut" }}
                     className="h-full rounded-full bg-gradient-to-r from-emerald-dark via-emerald to-cyan"
                   />
@@ -707,7 +711,7 @@ export function PresaleWidget() {
               </div>
               <div className="flex justify-between items-center mb-8">
                 <p className="text-white/55 text-xs">
-                  {isLoading ? "…" : `${progressPct.toFixed(2)}%`} of {formatCompact(toNum(maxPresale))}{" "}
+                  {isLoading ? "…" : progressLabel} of {formatCompact(toNum(maxPresale))}{" "}
                   {PRESALE_TOKEN.symbol} sold
                 </p>
                 {lastUpdated && (
@@ -742,10 +746,9 @@ export function PresaleWidget() {
                         title={m.note}
                         className={`px-3.5 py-2 rounded-xl border text-sm font-semibold transition-colors
                           focus-visible:ring-2 focus-visible:ring-emerald focus-visible:ring-offset-2 focus-visible:ring-offset-coin-black
-                          ${
-                            selected
-                              ? "border-emerald/50 bg-emerald/12 text-emerald-light"
-                              : "border-white/10 bg-white/4 text-white/70 hover:border-white/20"
+                          ${selected
+                            ? "border-emerald/50 bg-emerald/12 text-emerald-light"
+                            : "border-white/10 bg-white/4 text-white/70 hover:border-white/20"
                           }
                           disabled:opacity-35 disabled:cursor-not-allowed disabled:hover:border-white/10`}
                       >
@@ -840,11 +843,10 @@ export function PresaleWidget() {
 
                 {statusMessage && (
                   <p
-                    className={`text-sm rounded-lg px-3 py-2 border ${
-                      statusIsError
+                    className={`text-sm rounded-lg px-3 py-2 border ${statusIsError
                         ? "text-red-300 bg-red-500/10 border-red-500/20"
                         : "text-emerald-light bg-emerald/10 border-emerald/20"
-                    }`}
+                      }`}
                   >
                     {statusMessage}
                   </p>
@@ -958,11 +960,10 @@ export function PresaleWidget() {
                       <div className="flex justify-between items-center">
                         <dt className="text-white/55 text-xs">Status</dt>
                         <dd
-                          className={`px-2 py-0.5 rounded-full text-[10px] font-semibold border ${
-                            status === "Active"
+                          className={`px-2 py-0.5 rounded-full text-[10px] font-semibold border ${status === "Active"
                               ? "text-emerald-light bg-emerald/10 border-emerald/25"
                               : "text-white/60 bg-white/5 border-white/10"
-                          }`}
+                            }`}
                         >
                           {status}
                         </dd>
